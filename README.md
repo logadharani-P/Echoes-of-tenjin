@@ -39,7 +39,10 @@ Explore the festival, complete your preparations, meet your friends, obtain the 
 
 ## 🛠️ Technology
 
-The game was created using Pixelfork's game creation environment.
+1. Pixelfork AI – 3D game creation and development.
+2. Microsoft Copilot – AI-assisted brainstorming and development.
+3. ChatGPT (OpenAI) – Game concept development, story planning, prompt creation, documentation, and development guidance.
+4. GitHub – Source code hosting and version control.
 
 ## 🌐 Deployment
 
