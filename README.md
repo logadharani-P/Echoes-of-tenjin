@@ -1,23 +1,56 @@
-Echoes of Tenjin — Independent 3D reconstruction
-This is an original, fully playable, self-contained WebGL 3D reconstruction based on the user's written gameplay specification, not a copy of inaccessible Pixelfork project files. The original Pixelfork game's precise source structure, asset models, visual styling, and dependencies could not be verified. Pixelfork generally uses JavaScript and Three.js for 3D; this project instead uses dependency-free WebGL so it works offline without downloaded libraries.
+# 🎆 Echoes of Tenjin
 
-Start
-Extract the ZIP and open index.html in a modern desktop or mobile browser supporting WebGL. No installation, server, packages, or network connection required. If a browser restricts local ES modules, run python -m http.server 8000 in the extracted folder and visit http://localhost:8000.
+**A 3D festival adventure inspired by Japan's Tenjin Matsuri.**
 
-Play
-Choose boy or girl. Read the opening story.
-Move with WASD / arrow keys or touch arrows. Drag to rotate the third-person camera.
-Press E or Talk/Use near each of the five stalls and both friends, Aiko and Kenji.
-Visit the boarding pass desk at the pier and then the festival boat.
-Board within 5 minutes for the successful fireworks ending; otherwise see fireworks from the riverbank.
-Files
-index.html: main entry, HUD, character selection, dialogue, mobile controls
-style.css: responsive UI
-src/main.js: WebGL renderer, procedural 3D assets, camera, player controller, collision, festival scene, NPCs, shops, quest, timer, fireworks and both endings
-LICENSE: MIT license
-ASSET_CREDITS.md: provenance
-Limitations
-Procedural low-poly geometry is used instead of the original Pixelfork meshes, textures, and audio, which were not accessible. Collisions are simple axis-aligned barriers. This is a complete implementation of the described gameplay loop but not a verified pixel-perfect recreation of the original.
+## 🎮 Play the Game
 
-deployed link
+[Play Echoes of Tenjin](https://pixelfork.ai/p/echoes-of-tenjin-3pnr)
+
+## 📖 About the Game
+
+Echoes of Tenjin is a short 3D adventure set during the beautiful nighttime celebrations of Osaka's Tenjin Matsuri festival.
+
+Step into the role of a young festival-goer, explore the festival streets, enjoy traditional Japanese food, meet friends, and prepare for an unforgettable evening.
+
+With only five minutes to spare, complete your preparations, overcome an unexpected obstacle, and reach the festival boat before the fireworks begin!
+
+## ✨ Features
+
+- 3D festival-inspired environment.
+- Boy and girl character selection.
+- Interactive food stalls and shops.
+- Two friends with dialogue interactions.
+- Five-minute countdown challenge.
+- Story-driven objectives and exploration.
+- Festival boat and fireworks finale.
+- Two possible endings.
+
+## 🏮 Cultural Inspiration
+
+The game draws inspiration from **Tenjin Matsuri**, one of Japan's famous traditional festivals, celebrated in Osaka in honor of Sugawara no Michizane.
+
+The festival is known for its processions, illuminated boats, traditional performances, and spectacular fireworks.
+
+## 🕹️ Gameplay Objective
+
+Explore the festival, complete your preparations, meet your friends, obtain the boarding pass, and reach the boat before time runs out.
+
+**Will you make it aboard before the fireworks begin?**
+
+## 🛠️ Technology
+
+The game was created using Pixelfork's game creation environment.
+
+## 🌐 Deployment
+
+The playable game is publicly available here:
+
 https://pixelfork.ai/p/echoes-of-tenjin-3pnr
+
+## 👩‍💻 Creator
+
+Created by **Logadharani P**.
+
+---
+
+*Inspired by the traditions and atmosphere of Osaka's Tenjin Matsuri. The characters and quest storyline are fictional.*
